@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/warranty.db
+data/backups/
+*.xlsx
+*.xlsm
+.streamlit/
